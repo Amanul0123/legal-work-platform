@@ -175,3 +175,7 @@ npm install
 ```bash
 npm run lint
 ``` 
+
+<img width="1366" height="599" alt="Home-Page-Legal-Work" src="https://github.com/user-attachments/assets/edb0fc54-b4d4-43ba-86c7-0e5a547a405c" />
+<img width="1366" height="599" alt="Home-Page-Light-Legal-Work" src="https://github.com/user-attachments/assets/d9a6b7ba-2b57-4c16-b6bc-6f14dcc37468" />
+
